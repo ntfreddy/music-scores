@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="44ca0d725ebfcc5e8f8ce02d12a7a806" Title="01. EXERCICE BLUES" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 2">
+      <Song UniqueId="44ca0d725ebfcc5e8f8ce02d12a7a806" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

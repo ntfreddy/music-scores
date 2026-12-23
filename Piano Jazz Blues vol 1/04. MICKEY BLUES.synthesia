@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="e377f8759f59988df6f3573e7d88ae55" Title="04. MICKEY BLUES" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="e377f8759f59988df6f3573e7d88ae55" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

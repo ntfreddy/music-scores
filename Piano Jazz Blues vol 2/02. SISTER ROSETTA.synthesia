@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="61e219d7c73dcc0611394b36c434d3e2" Title="02. SISTER ROSETTA" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 2">
+      <Song UniqueId="61e219d7c73dcc0611394b36c434d3e2" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="27854ec8209a2756667e6b3b1f6b9825" Title="03. MEMPHIS BLUES" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="27854ec8209a2756667e6b3b1f6b9825" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

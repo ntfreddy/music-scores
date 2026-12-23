@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="1a2abed83e7133f6632cc18e7763b69a" Title="15. ELEGY" FingerHints="79 m3: 678---670---678---670---79 m7: 678---670---678---670---68080--79--68--898068 m12: --806867688069--6978 m15: 70 m17: 79 m19: 678------670 m29: --0 m30: 6880 m32: 6790 t1: 51231252125421521521231253125421521521554321543531253123123121213314---1--125312--215-15 m30: -234125354122" HandParts="b39897bf96ffc001effffc8f2267daa1;8111c1bf819ffb9048027acfc5ae4abc;3cc91f9ff663654d106be06fc2d97963" Parts="t0:RA t1:LA" />
+  </Songs>
+  <Groups>
+    <Group Name="Méthode de piano vol 3">
+      <Song UniqueId="1a2abed83e7133f6632cc18e7763b69a" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="6c6d19f6ad789da38c8571337977dc32" Title="06. NEW COT COT" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="6c6d19f6ad789da38c8571337977dc32" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

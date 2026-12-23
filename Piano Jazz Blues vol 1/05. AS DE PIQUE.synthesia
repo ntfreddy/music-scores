@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="1b566e1858c39a0cffe8a421167fdee9" Title="05. AS DE PIQUE" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="1b566e1858c39a0cffe8a421167fdee9" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
