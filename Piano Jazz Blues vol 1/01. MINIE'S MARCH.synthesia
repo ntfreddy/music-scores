@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="a2c7155183b43a06c75100ac1a4708b8" Title="01. MINIE'S MARCH" FingerHints="67 m3: -9067679-6767967679-6767967679967679978780676799676796767996767967679967679978780669 t1: 4231425213452134521345213452134541415213452134521345213452134541415425" HandParts="596e3f51e6607f49a54ce7bcdf081fe9;c8b9f71c030ad522417c0c1edba619bb;186b7e878abfd7ef5c626c2bfce04a48" Parts="t0:RA t1:LA" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="a2c7155183b43a06c75100ac1a4708b8" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

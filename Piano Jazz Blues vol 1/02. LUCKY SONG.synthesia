@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="d649eb45ea70c3f9f0f1b699b3021d31" Title="02. LUCKY SONG" FingerHints="7869808768087678087698767080808 m20: 09898989876808768087678087698767 t1: 1241521252125212552125 m7: 521252125212552125212325212 m13: 5212 m15: 445212-52--51--52--51--52--51--52--51--52--51--52--51--445212 m26: 5212 m28: 5212 m30: 5212 m32: 5212 m34: 5212 m36: 4452125" HandParts="041919a571f95381456d09b79546dd01;a1d2368f0a2048cfadc9e0512c3c82e0;0e872f5143ad33586429f38fac751f18" Parts="t0:RA t1:LA" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="d649eb45ea70c3f9f0f1b699b3021d31" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
