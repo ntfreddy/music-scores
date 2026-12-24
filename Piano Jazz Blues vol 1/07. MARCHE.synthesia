@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="aa79e935000c904f57087ce89488f408" Title="07. MARCHE" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="aa79e935000c904f57087ce89488f408" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
