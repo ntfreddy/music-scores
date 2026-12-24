@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="9912e91097dc9d5ef3b1d0b373dc2fb7" Title="08. KRISHNA SONG" />
+  </Songs>
+  <Groups>
+    <Group Name="Piano Jazz Blues vol 1">
+      <Song UniqueId="9912e91097dc9d5ef3b1d0b373dc2fb7" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
